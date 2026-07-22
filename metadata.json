@@ -1,0 +1,6 @@
+{
+  "name": "سیبک",
+  "description": "پلتفرم همکاری و پژوهش دانش‌آموزی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
